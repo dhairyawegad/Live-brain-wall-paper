@@ -11,14 +11,11 @@ data/
 cache/
 
 # Rendered videos are too big for GitHub: re-render them (see README.md).
-# Only the v8 stills and preview are kept.
+# Every version's stills, previews and screen saver thumbnails are kept.
 out/*
-!out/Still-4K-v8-Gold-Slow.png
-!out/Still-MacBook-v8-Gold-Slow.png
-!out/Preview-v8-Gold-Slow.png
+!out/Still-*.png
+!out/Preview*.png
 screensaver/*.mov
-screensaver/thumbnail-*.png
-!screensaver/thumbnail-v8-Gold-Slow.png
 
 # Built apps
 BrainWallpaper.app/Contents/MacOS/

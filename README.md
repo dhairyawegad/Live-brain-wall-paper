@@ -4,9 +4,33 @@
 
 A live wallpaper and screen saver for macOS. The version in use is **v8 Gold Slow**: a
 rotating 3D gold tractography of the whole brain, with neurons firing in calm whitish-gold
-bursts inside a faint gold outline. The earlier versions are described below.
+bursts inside a faint gold outline. Every earlier version is here too: see the previews
+below. Each one renders from its own preset.
 
-A seamless 60-second loop that mixes a 7T-style grayscale MRI slice with
+## Previews of every version
+
+<table>
+<tr>
+<td width="50%"><img src="docs/previews/v8-Gold-Slow.jpg" alt="v8 Gold Slow preview"><br><b>v8 Gold Slow</b> (in use): v4's calm firing inside v7's faint gold fold-line shell.<br>Preset <code>gold-slow</code></td>
+<td width="50%"><img src="docs/previews/v7-Gold-Faint.jpg" alt="v7 Gold Faint preview"><br><b>v7 Gold Faint</b>: only faint gold fold lines as the shell, with fast volleys in the prefrontal cortex.<br>Preset <code>gold-faint</code></td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/previews/v6-Gold-Outline.jpg" alt="v6 Gold Outline preview"><br><b>v6 Gold Outline</b>: v5 without the gray glass: a crisp pale-gold edge plus faint fold lines.<br>Preset <code>gold-outline</code></td>
+<td width="50%"><img src="docs/previews/v5-Gold-PFC.jpg" alt="v5 Gold PFC preview"><br><b>v5 Gold PFC</b>: v4 with a denser prefrontal cortex that fires in fast, short volleys.<br>Preset <code>gold-pfc</code></td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/previews/v4-Gold-Firing.jpg" alt="v4 Gold Firing preview"><br><b>v4 Gold Firing</b>: no MRI slice. The gold tractography turns inside a glass brain while neurons fire in calm whitish-gold bursts.<br>Preset <code>gold-firing</code></td>
+<td width="50%"><img src="docs/previews/v3-Gold.jpg" alt="v3 Gold preview"><br><b>v3 Gold</b>: v2 in metallic gold, with a near-neutral MRI slice.<br>Preset <code>gold</code></td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/previews/v2.jpg" alt="v2 preview"><br><b>v2</b>: direction-coloured fibres rise from an MRI slice sweeping through a translucent glass brain, on black.<br>No preset (the default look)</td>
+<td width="50%"><img src="docs/previews/v1.jpg" alt="v1 preview"><br><b>v1</b>: the first render, with a dark blue background and a scanner circle.<br>No preset: v2's look replaced it</td>
+</tr>
+</table>
+
+## How each version looks and moves
+
+Every version is a seamless 60-second loop. v1 mixes a 7T-style grayscale MRI slice with
 direction-coloured white-matter fibres:
 
 - An axial MRI slice sweeps up and down through the brain. Its white matter is
@@ -47,7 +71,7 @@ direction-coloured white-matter fibres:
 
 ## Getting started
 
-This repository has the code and the v8 stills. The videos and the brain data are too
+This repository has the code and every version's stills and previews. The videos and the brain data are too
 big for GitHub, so you download the data and render the videos yourself. It needs a Mac
 with macOS 13 or later and Python 3.12. Rendering one version takes about 15 minutes on an
 Apple M5.
@@ -111,6 +135,10 @@ v2 is the default look with no preset.
 ## Files
 
 The videos below aren't in the repository. They are made by `scripts/render_version.sh`.
+
+Every version's stills (`out/Still-4K-*.png`, `out/Still-MacBook-*.png`), previews
+(`out/Preview-*.png`, plus `out/Preview.png` for v1) and screen saver thumbnails are in the
+repository. Smaller copies of the previews for this page are in `docs/previews/`.
 
 | File | For |
 |---|---|
