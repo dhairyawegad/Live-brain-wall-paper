@@ -1,0 +1,70 @@
+BRAIN WALLPAPER
+===============
+
+A live wallpaper for Mac: a slowly turning golden map of the brain's nerve fibers
+(tractography) inside a glass brain, with neurons firing in bright, whitish-gold bursts.
+It plays behind your desktop icons on every screen, as a seamless 60-second loop.
+
+Needs macOS 13 Ventura or later. Works on Apple silicon and Intel Macs.
+
+
+INSTALL
+-------
+1. Drag "Brain Wallpaper" into your Applications folder.
+2. Open it from Applications.
+
+   The first time, macOS says it can't verify the app, because it isn't signed with
+   a paid Apple developer certificate. To allow it:
+     - Click Done (or OK) in that message.
+     - Open System Settings > Privacy & Security, scroll down, and click
+       "Open Anyway" next to the Brain Wallpaper message.
+     - Confirm with Open Anyway, and your password or Touch ID if asked.
+   You only need to do this once.
+
+3. A brain icon appears in the menu bar and the wallpaper starts playing.
+   It asks whether to open at login.
+
+
+MENU BAR ICON
+-------------
+  Pause / Resume           Stop or restart the animation.
+  Open at Login            Start Brain Wallpaper automatically when you log in.
+  Add to Screen Savers     Adds the video to the screen savers. Then choose
+                           "Brain Wallpaper" in System Settings > Screen Saver.
+  Remove from Screen Savers
+  Quit Brain Wallpaper     Your regular wallpaper comes back.
+
+Brain Wallpaper never changes your regular wallpaper. It plays on top of it, so
+Mission Control and the login screen still show your normal wallpaper.
+
+
+UNINSTALL
+---------
+1. If you added it to screen savers: choose Remove from Screen Savers in its menu.
+2. If Open at Login is on, turn it off in its menu.
+3. Quit it, then move "Brain Wallpaper" from Applications to the Trash.
+
+
+CREDITS
+-------
+Brain fibers: Advanced Atlas of 80 Bundles in MNI space (c) Eleftherios Garyfallidis,
+licensed under a Creative Commons Attribution 4.0 International License
+(http://creativecommons.org/licenses/by/4.0/). Curated from the HCP-842
+population-averaged atlas:
+  Garyfallidis et al., "Recognition of white matter bundles using local and global
+  streamline-based registration and clustering", NeuroImage 170 (2017) 283-297.
+  Yeh et al., "Population-averaged atlas of the macroscale human structural
+  connectome and its network topology", NeuroImage 178 (2018) 57-68.
+The fibers are shown resampled, recolored gold and animated.
+
+Glass brain surface: made from the MNI ICBM152 2009c nonlinear asymmetric template.
+  Copyright (C) 1993-2009 Louis Collins, McConnell Brain Imaging Centre,
+  Montreal Neurological Institute, McGill University. Permission to use, copy,
+  modify, and distribute this software and its documentation for any purpose and
+  without fee is hereby granted, provided that the above copyright notice appear in
+  all copies. The authors and McGill University make no representations about the
+  suitability of this software for any purpose. It is provided "as is" without
+  express or implied warranty.
+  Fonov et al., NeuroImage 54 (2011) 313-327; NeuroImage 47 (2009) S102.
+
+This is an artistic visualization, not a medical image.

@@ -1,0 +1,32 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Downloaded brain data (see "Getting started" in README.md) and render caches
+data/
+cache/
+
+# Rendered videos are too big for GitHub: re-render them (see README.md).
+# Only the v8 stills and preview are kept.
+out/*
+!out/Still-4K-v8-Gold-Slow.png
+!out/Still-MacBook-v8-Gold-Slow.png
+!out/Preview-v8-Gold-Slow.png
+screensaver/*.mov
+screensaver/thumbnail-*.png
+!screensaver/thumbnail-v8-Gold-Slow.png
+
+# Built apps
+BrainWallpaper.app/Contents/MacOS/
+BrainWallpaper.app/Contents/_CodeSignature/
+share/build/
+share/dist/
+
+# This Mac's own state
+backup/
+wallpaper.log
+previous-wallpaper.txt
