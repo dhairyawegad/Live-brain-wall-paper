@@ -247,3 +247,9 @@ Use `--stills 0,0.25,0.5 --out out/look.png` to preview frames.
   Copyright (C) 1993–2009 Louis Collins, McConnell Brain Imaging Centre,
   Montreal Neurological Institute, McGill University.
   Fonov et al., *NeuroImage* 54 (2011); *NeuroImage* 47 (2009) S102.
+
+## License
+
+The code in this repository is under the MIT license: see [`LICENSE`](LICENSE). The
+stills, previews and videos are made from the brain data listed under Data credits, so
+anyone reusing them must also include those credits.
